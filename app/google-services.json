@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "532249400611",
+    "project_id": "clinic-c026-01-2678-24",
+    "storage_bucket": "clinic-c026-01-2678-24.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:532249400611:android:f6beccd709c50717bd2896",
+        "android_client_info": {
+          "package_name": "com.example.clinicregister"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDv5JK9PW1bAHJA0zAb_q8rlb9y-nCD1YQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
